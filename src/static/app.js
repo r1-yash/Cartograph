@@ -484,7 +484,7 @@ function renderChatHistory(items) {
     <div class="welcome-chat">
       <div class="ai-avatar"><i class="fa-solid fa-brain"></i></div>
       <div class="welcome-body">
-        <h4>Welcome to Vectorless RAG Navigation</h4>
+        <h4>Welcome to Cartograph</h4>
         <p>Using <strong>hierarchical topic-tree LLM reasoning</strong> to navigate lecture content without chunking or vector embeddings.</p>
       </div>
     </div>

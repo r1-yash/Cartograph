@@ -43,7 +43,7 @@ from src.services.storage import (
 from src.services.llm_client import LLMClientError
 
 app = FastAPI(
-    title="Vectorless RAG Lecture Navigator",
+    title="Cartograph",
     description="Hierarchical topic-tree LLM reasoning retrieval over YouTube lectures",
     version="0.2.0",
 )

@@ -1,4 +1,4 @@
-# Vectorless RAG Lecture Navigator
+# Cartograph
 
 A high-performance web application that builds a **hierarchical topic tree (PageIndex style)** from YouTube lecture transcripts and performs **vectorless RAG** using LLM reasoning over topic summaries—**with zero embeddings and zero vector databases**.
 
@@ -63,7 +63,7 @@ flowchart TD
 ## Project Structure
 
 ```
-vectorless-rag-navigator/
+cartograph/
 ├── pyproject.toml            # Package dependencies managed via uv
 ├── Dockerfile                # Multi-stage container definition
 ├── docker-compose.yml        # Docker compose configuration
